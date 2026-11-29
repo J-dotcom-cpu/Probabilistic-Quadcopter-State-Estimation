@@ -1,0 +1,827 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+                              C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o (atan2f)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+                              C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o (sqrtf)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o) (__ieee754_sqrtf)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o) (__ieee754_atan2f)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o) (atanf)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o) (fabsf)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o) (__errno)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o) (_impure_ptr)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o) (__sf)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (_fwalk_sglue)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (__sread)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (memset)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o) (_close_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o) (errno)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o) (_lseek_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o) (_read_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o) (_write_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o) (_free_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (_malloc_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o) (__malloc_lock)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (_fclose_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o) (__sflush_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o) (_sbrk_r)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o) (sysconf)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o) (_close)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o) (_lseek)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o) (_read)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o) (_sbrk)
+C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+                              C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o) (_write)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .text.blinky   0x00000000       0x50 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .debug_info    0x00000000       0x97 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .debug_abbrev  0x00000000       0x50 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .debug_rnglists
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .debug_line    0x00000000      0x139 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .debug_str     0x00000000      0x162 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .debug_frame   0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+ .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+ .debug_str     0x00000000       0xc1 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .data.matrix_A
+                0x00000000      0x144 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .data.matrix_C
+                0x00000000       0xb4 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .data.Q        0x00000000       0x64 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .data.R        0x00000000      0x144 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .rodata.SIGMA0_DIAG
+                0x00000000       0x24 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .text.kalman_init
+                0x00000000      0x16c C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .text.update_one
+                0x00000000      0x234 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .text.Kalman_filter
+                0x00000000      0x268 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .debug_info    0x00000000      0x44d C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .debug_abbrev  0x00000000      0x14c C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .debug_aranges
+                0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .debug_rnglists
+                0x00000000       0x22 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .debug_line    0x00000000      0x317 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .debug_str     0x00000000      0x1c5 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .debug_frame   0x00000000       0x84 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .text.mpu_read
+                0x00000000       0xa0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .text.read_z   0x00000000      0x164 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+ .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+ .debug_str     0x00000000       0xc5 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+ .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+ .debug_str     0x00000000       0xc1 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .text.arm_mat_add_f32
+                0x00000000       0x74 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .debug_info    0x00000000      0x1f5 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .debug_abbrev  0x00000000       0xe2 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .debug_rnglists
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .debug_line    0x00000000      0x1a8 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .debug_str     0x00000000      0x2da C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .text.arm_mat_cholesky_f32
+                0x00000000      0x1a4 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .debug_info    0x00000000      0x26f C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .debug_abbrev  0x00000000      0x11b C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .debug_rnglists
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .debug_line    0x00000000      0x295 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .debug_str     0x00000000      0x2d8 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .debug_frame   0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .text.arm_mat_init_f32
+                0x00000000       0x2e C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .debug_info    0x00000000      0x140 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .debug_abbrev  0x00000000       0xb1 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .debug_rnglists
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .debug_line    0x00000000      0x170 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .debug_str     0x00000000      0x1e6 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .text.arm_mat_inverse_f32
+                0x00000000      0x6f2 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .debug_info    0x00000000      0x545 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .debug_abbrev  0x00000000      0x12e C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .debug_rnglists
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .debug_line    0x00000000      0x33e C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .debug_str     0x00000000      0x339 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .text.arm_mat_mult_f32
+                0x00000000       0xf2 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .debug_info    0x00000000      0x286 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .debug_abbrev  0x00000000       0xf4 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .debug_rnglists
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .debug_line    0x00000000      0x1e0 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .debug_str     0x00000000      0x2f6 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .text.arm_mat_scale_f32
+                0x00000000       0x6a C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .debug_info    0x00000000      0x1e8 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .debug_abbrev  0x00000000       0xf3 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .debug_rnglists
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .debug_line    0x00000000      0x1a3 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .debug_str     0x00000000      0x2d3 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .text.arm_mat_solve_lower_triangular_f32
+                0x00000000      0x120 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .debug_info    0x00000000      0x24c C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .debug_abbrev  0x00000000       0xfc C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .debug_rnglists
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .debug_line    0x00000000      0x213 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .debug_str     0x00000000      0x2cc C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .text.arm_mat_solve_upper_triangular_f32
+                0x00000000      0x122 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .debug_info    0x00000000      0x24b C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .debug_abbrev  0x00000000      0x10d C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .debug_rnglists
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .debug_line    0x00000000      0x215 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .debug_str     0x00000000      0x2cc C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .text.arm_mat_sub_f32
+                0x00000000       0x74 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .debug_info    0x00000000      0x1f5 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .debug_abbrev  0x00000000       0xe2 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .debug_rnglists
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .debug_line    0x00000000      0x1a8 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .debug_str     0x00000000      0x2da C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .text.arm_mat_trans_f32
+                0x00000000       0x80 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .debug_info    0x00000000      0x20f C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .debug_abbrev  0x00000000       0xf4 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .debug_rnglists
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .debug_line    0x00000000      0x1ab C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .debug_str     0x00000000      0x2c7 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .text.arm_mat_vec_mult_f32
+                0x00000000      0x270 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .debug_info    0x00000000      0x2b1 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .debug_abbrev  0x00000000       0xe1 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .debug_rnglists
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .debug_line    0x00000000      0x298 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .debug_str     0x00000000      0x267 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x1c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x1c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0xf0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xc0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x3c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x24 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x24 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .bss.__stdio_exit_handler
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x44 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x24 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x40 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x24 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x8c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .text.memset   0x00000000       0x88 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .debug_frame   0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x24 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0x6c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x3c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .text._malloc_trim_r
+                0x00000000       0xac C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .text._free_r  0x00000000      0x218 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x80 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000      0x5ac C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss.__malloc_current_mallinfo
+                0x00000000       0x28 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss.__malloc_max_total_mem
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss.__malloc_max_sbrked_mem
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .data.__malloc_sbrk_base
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss.__malloc_top_pad
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .data.__malloc_trim_threshold
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .data.__malloc_av_
+                0x00000000      0x408 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x54 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .text._fclose_r
+                0x00000000       0xc4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .text.fclose   0x00000000       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .debug_frame   0x00000000       0x3c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x134 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x70 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x90 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x84 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x24 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .text.sysconf  0x00000000       0x1c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .debug_frame   0x00000000       0x28 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .text._close   0x00000000       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .gnu.warning._close
+                0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .debug_frame   0x00000000       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .text._lseek   0x00000000       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .gnu.warning._lseek
+                0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .debug_frame   0x00000000       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .text._read    0x00000000       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .gnu.warning._read
+                0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .debug_frame   0x00000000       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .text._sbrk    0x00000000       0x1c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .bss.heap_end.0
+                0x00000000        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .debug_frame   0x00000000       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .text._write   0x00000000       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .gnu.warning._write
+                0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .debug_frame   0x00000000       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x00040000         xr
+SRAM             0x20000000         0x00008000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
+START GROUP
+LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a
+LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc.a
+END GROUP
+START GROUP
+LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc.a
+LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a
+END GROUP
+                0x20008000                        _estack = (ORIGIN (SRAM) + LENGTH (SRAM))
+
+.text           0x00000000      0xaf0
+ *(.isr_vector)
+ .isr_vector    0x00000000       0x40 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+                0x00000000                vector_table
+ *(.text*)
+ .text.mpu_write
+                0x00000040       0xa4 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x00000040                mpu_write
+ .text.mpu_burst_read
+                0x000000e4       0xc4 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x000000e4                mpu_burst_read
+ .text.main     0x000001a8      0x50c C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x000001a8                main
+ .text.Reset_Handler
+                0x000006b4       0x74 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+                0x000006b4                Reset_Handler
+ .text.Default_Handler
+                0x00000728        0x8 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+                0x00000728                SysTick_Handler
+                0x00000728                NMI_Handler
+                0x00000728                Default_Handler
+                0x00000728                HardFault_Handler
+ .text.atan2f   0x00000730        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+                0x00000730                atan2f
+ .text.sqrtf    0x00000734       0x50 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+                0x00000734                sqrtf
+ .text.__ieee754_sqrtf
+                0x00000784        0x8 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+                0x00000784                __ieee754_sqrtf
+ .text.__ieee754_atan2f
+                0x0000078c      0x144 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+                0x0000078c                __ieee754_atan2f
+ .text.atanf    0x000008d0      0x1b8 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+                0x000008d0                atanf
+ .text.fabsf    0x00000a88       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                0x00000a88                fabsf
+ .text.__errno  0x00000a98        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+                0x00000a98                __errno
+ *(.rodata*)
+ .rodata        0x00000aa4       0x11 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ *fill*         0x00000ab5        0x3 
+ .rodata.CSWTCH.7
+                0x00000ab8        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .rodata.CSWTCH.6
+                0x00000ac4        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .rodata.atanlo
+                0x00000ad0       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .rodata.atanhi
+                0x00000ae0       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+                0x00000af0                        . = ALIGN (0x4)
+                0x00000af0                        _etext = .
+
+.glue_7         0x00000af0        0x0
+ .glue_7        0x00000af0        0x0 linker stubs
+
+.glue_7t        0x00000af0        0x0
+ .glue_7t       0x00000af0        0x0 linker stubs
+
+.vfp11_veneer   0x00000af0        0x0
+ .vfp11_veneer  0x00000af0        0x0 linker stubs
+
+.v4_bx          0x00000af0        0x0
+ .v4_bx         0x00000af0        0x0 linker stubs
+
+.iplt           0x00000af0        0x0
+ .iplt          0x00000af0        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+
+.rel.dyn        0x00000af0        0x0
+ .rel.iplt      0x00000af0        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+
+.data           0x20000000      0x218 load address 0x00000af0
+                0x20000000                        _sdata = .
+ *(.data*)
+ .data.Z        0x20000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x20000000                Z
+ .data._impure_ptr
+                0x20000014        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+                0x20000014                _impure_ptr
+ .data._impure_data
+                0x20000018      0x200 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+                0x20000018                _impure_data
+                0x20000218                        . = ALIGN (0x4)
+                0x20000218                        _edata = .
+
+.igot.plt       0x20000218        0x0 load address 0x00000d08
+ .igot.plt      0x20000218        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+
+.bss            0x20000218      0x154 load address 0x00000d08
+                0x20000218                        _sbss = .
+ *(.bss*)
+ .bss.Noise_Sample
+                0x20000218       0x1c C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x20000218                Noise_Sample
+ .bss.__sf      0x20000234      0x138 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+                0x20000234                __sf
+ *(COMMON)
+                0x2000036c                        . = ALIGN (0x4)
+                0x2000036c                        _ebss = .
+                0x2000036c                        PROVIDE (end = _ebss)
+OUTPUT(build/drone.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000      0x5c7
+ .debug_info    0x00000000      0x480 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .debug_info    0x00000480      0x147 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+
+.debug_abbrev   0x00000000      0x275
+ .debug_abbrev  0x00000000      0x18e C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .debug_abbrev  0x0000018e       0xe7 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+
+.debug_aranges  0x00000000       0x68
+ .debug_aranges
+                0x00000000       0x40 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .debug_aranges
+                0x00000040       0x28 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+
+.debug_rnglists
+                0x00000000       0x49
+ .debug_rnglists
+                0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .debug_rnglists
+                0x00000030       0x19 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+
+.debug_line     0x00000000      0x8ae
+ .debug_line    0x00000000      0x73c C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .debug_line    0x0000073c      0x172 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+
+.debug_str      0x00000000      0x219
+ .debug_str     0x00000000      0x219 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                                0x22f (size before relaxing)
+ .debug_str     0x00000219        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+                                0x1b2 (size before relaxing)
+
+.comment        0x00000000       0x46
+ .comment       0x00000000       0x46 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                                 0x47 (size before relaxing)
+ .comment       0x00000046        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+                                 0x47 (size before relaxing)
+
+.ARM.attributes
+                0x00000000       0x34
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .ARM.attributes
+                0x00000034       0x34 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .ARM.attributes
+                0x00000068       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .ARM.attributes
+                0x0000009c       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .ARM.attributes
+                0x000000d0       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .ARM.attributes
+                0x00000104       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .ARM.attributes
+                0x00000138       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .ARM.attributes
+                0x0000016c       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .ARM.attributes
+                0x000001a0       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .ARM.attributes
+                0x000001d4       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000208       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+
+.debug_frame    0x00000000      0x3c8
+ .debug_frame   0x00000000       0xec C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .debug_frame   0x000000ec       0x48 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .debug_frame   0x00000134       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .debug_frame   0x00000154       0x48 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .debug_frame   0x0000019c       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .debug_frame   0x000001bc       0x44 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .debug_frame   0x00000200       0x4c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .debug_frame   0x0000024c       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .debug_frame   0x0000026c       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .debug_frame   0x0000028c      0x13c C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)

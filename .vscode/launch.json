@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug TM4C123",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "build/drone.elf",
+      "configFiles": ["board/ti_ek-tm4c123gxl.cfg"],
+      "runToEntryPoint": "main",
+      "gdbPath": "C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gdb.exe"
+    }
+  ]
+}
