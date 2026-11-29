@@ -1,0 +1,14 @@
+# Keil
+Objects/
+Listings/
+*.uvguix.*
+*.axf
+# Code Composer Studio
+Debug/
+Release/
+.settings/
+*.out
+*.map
+# general
+*.o
+*.d
