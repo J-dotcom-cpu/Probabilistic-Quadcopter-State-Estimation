@@ -32,8 +32,8 @@
  * backwards. Each one flips the accelerometer angle AND the gyro of that
  * axis together, so the Kalman filter stays consistent.                  */
 #define ROLL_SIGN   ( 1.0f)
-#define PITCH_SIGN  ( 1.0f)
-#define YAW_SIGN    ( 1.0f)
+#define PITCH_SIGN  ( -1.0f)
+#define YAW_SIGN    ( -1.0f)
 
 /* SSI0 + PA2..PA5. Leaves PA0/PA1 (UART0) alone. */
 void spi0_init(void);
