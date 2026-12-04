@@ -1,4 +1,5 @@
 #include <stdint.h>
+#include "tm4c123gh6pm.h"
 
 extern uint32_t _etext, _sdata, _edata, _sbss, _ebss, _estack;
 int main(void);
@@ -16,10 +17,16 @@ void Reset_Handler(void)
     while (1) { }
 }
 
-void Default_Handler(void) { while (1) { } }
+void Default_Handler(void)
+{
+    if (SYSCTL_PRPWM_R & 0x01u)   /* PWM0 powered? */
+        PWM0_ENABLE_R = 0;        /* stop all four motor signals */
+    while (1) { }
+}
 void NMI_Handler(void)       __attribute__((weak, alias("Default_Handler")));
 void HardFault_Handler(void) __attribute__((weak, alias("Default_Handler")));
 void SysTick_Handler(void)   __attribute__((weak, alias("Default_Handler")));
+void UART1_ISR(void)         __attribute__((weak, alias("Default_Handler")));
 
 __attribute__((section(".isr_vector")))
 void (* const vector_table[])(void) = {
@@ -36,6 +43,12 @@ void (* const vector_table[])(void) = {
     0,                         // 13 reserved
     Default_Handler,           // 14 PendSV
     SysTick_Handler,           // 15 SysTick
-    // Chip interrupts (timers, I2C, UART...) go here later, in the order
-    // given in the datasheet's interrupt table.
+    /* chip interrupts: IRQ n is entry 16 + n */
+    Default_Handler,           // IRQ 0  GPIO port A
+    Default_Handler,           // IRQ 1  GPIO port B
+    Default_Handler,           // IRQ 2  GPIO port C
+    Default_Handler,           // IRQ 3  GPIO port D  (IMU INT on PD2)
+    Default_Handler,           // IRQ 4  GPIO port E
+    Default_Handler,           // IRQ 5  UART0
+    UART1_ISR,                 // IRQ 6  UART1        (MAVLink from the ESP32)
 };

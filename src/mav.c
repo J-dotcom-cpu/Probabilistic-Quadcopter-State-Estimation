@@ -1,10 +1,14 @@
 
 #include "mav.h"
 #include "types.h"
+#include "cmsis_compiler.h"     /* __disable_irq, __get_PRIMASK, __set_PRIMASK */
 
-extern  uint32_t time_since_boot;
+extern volatile uint32_t time_since_boot;   /* ms, defined in main.c */
+extern volatile uint32_t last_rc_ms;        /* time of the last MANUAL_CONTROL, for the failsafe */
 extern volatile int controllerX, controllerY, controllerZ, controllerR;
 extern volatile int ArmMotors;
+
+#define ARM_THROTTLE_MAX 50     /* refuse to arm unless throttle (z, 0..1000) is below this */
 
 static const uint32_t system_id = 1;
 static const uint8_t component_id = 1;
@@ -17,13 +21,14 @@ static mavlink_message_t msg_queue[QUEUE_SIZE];
 
 
 void mavlink_queue_append(const mavlink_message_t* msg) {
+    uint32_t primask = __get_PRIMASK();    /* remember whether interrupts were on */
     __disable_irq();
     if((msg_queue_tail + 1)%QUEUE_SIZE == msg_queue_head) {
-        __enable_irq(); return;
+        __set_PRIMASK(primask); return;
     }
     msg_queue[msg_queue_tail] = *msg;
     msg_queue_tail = (msg_queue_tail + 1)%QUEUE_SIZE;
-    __enable_irq();
+    __set_PRIMASK(primask);                /* put them back the way they were */
 }
 
 void mavlink_pop_queue() {
@@ -68,8 +73,13 @@ void mavlink_parse() {
                 if(cmd.target_system != system_id || (cmd.target_component != component_id && cmd.target_component != 0)) break;
 
                 if(cmd.command == MAV_CMD_COMPONENT_ARM_DISARM) {
-                    ArmMotors = cmd.param1;
-                    result = MAV_RESULT_ACCEPTED;
+                    int arm = (cmd.param1 > 0.5f);
+                    if(arm && controllerZ > ARM_THROTTLE_MAX) {
+                        result = MAV_RESULT_DENIED;       /* throttle stick not at the bottom */
+                    } else {
+                        ArmMotors = arm;                  /* disarm is always allowed */
+                        result = MAV_RESULT_ACCEPTED;
+                    }
                 }
                 
                 mavlink_msg_command_ack_pack(system_id, component_id, &command_ack, cmd.command, result, 0, 0, msg.sysid, msg.compid);
@@ -94,6 +104,7 @@ void mavlink_parse() {
                 if(control.target != system_id) break;
                 controllerX = control.x; controllerY = control.y; controllerZ = control.z;
                 controllerR = control.r;
+                last_rc_ms = time_since_boot;     /* failsafe: main loop disarms if this gets old */
                 break;
             }
         

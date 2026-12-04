@@ -15,7 +15,8 @@ SIZE    = arm-none-eabi-size
 
 CFLAGS  = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard \
           -O0 -g -Wall -Wextra -std=c11 \
-          -ffunction-sections -fdata-sections -Iinc -Iinc/cmsis
+          -ffunction-sections -fdata-sections -Iinc -Iinc/cmsis \
+          -Iinc/mavlink/common   # MAVLink C library (c_library_v2) goes in inc/mavlink/
 LDFLAGS = -T $(LDSCRIPT) -nostartfiles --specs=nosys.specs -Wl,--gc-sections \
           -Wl,-Map=build/$(TARGET).map
 LIBS    = -lm
