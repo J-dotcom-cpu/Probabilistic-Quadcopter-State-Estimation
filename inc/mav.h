@@ -37,7 +37,7 @@
 // PARAM_REQUEST_LIST (21)
 // https://mavlink.io/en/services/parameter.html
 
-#define QUEUE_SIZE 32
+#define QUEUE_SIZE 16   /* each slot is ~290 bytes of RAM */
 
 
 

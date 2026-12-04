@@ -12,3 +12,10 @@ Release/
 # general
 *.o
 *.d
+# build output
+build/
+*.elf
+*.bin
+# python
+__pycache__/
+*.pyc
