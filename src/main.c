@@ -8,7 +8,10 @@
 #include "stdio.h"
 #include <math.h>
 
-
+volatile uint32_t time_since_boot = 0;   // ms, ++ in SysTick_Handler
+volatile uint32_t last_rc_ms = 0;        // for the failsafe below
+volatile int controllerX, controllerY, controllerZ, controllerR;
+volatile int ArmMotors = 0;
 
 // int Read_MPU_ADDR(void){}
 
