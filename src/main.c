@@ -23,6 +23,14 @@ volatile int ArmMotors = 0;
 float Z[5] = {1.0f,1.0f,1.0f,1.0f,1.0f};
 float Noise_Sample[7];
 
+/* ---- shared with mav.c --------------------------------------------- */
+volatile uint32_t time_since_boot = 0;   /* ms; increment it in SysTick_Handler (1 kHz) */
+volatile uint32_t last_rc_ms = 0;        /* set by mav.c on every MANUAL_CONTROL        */
+volatile int controllerX, controllerY, controllerZ, controllerR;   /* sticks, from QGC  */
+volatile int ArmMotors = 0;
+/* Failsafe, for the flight loop:
+ *   if (ArmMotors && time_since_boot - last_rc_ms > 500) ArmMotors = 0;            */
+
 void mpu_write(uint8_t addr, uint8_t data){
     GPIO_PORTA_DATA_R &= ~0x08;
     while((SSI0_SR_R & 0x02u) == 0) { }
