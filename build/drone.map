@@ -1,9 +1,9 @@
 Archive member included to satisfy reference by file (symbol)
 
 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
-                              C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o (atan2f)
+                              C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o (atan2f)
 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
-                              C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o (sqrtf)
+                              C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o (sqrtf)
 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
                               C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o) (__ieee754_sqrtf)
 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
@@ -63,271 +63,271 @@ C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-n
 
 Discarded input sections
 
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .text.blinky   0x00000000       0x50 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .debug_info    0x00000000       0x97 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .debug_abbrev  0x00000000       0x50 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .text.blinky   0x00000000       0x50 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .debug_info    0x00000000       0x97 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .debug_abbrev  0x00000000       0x50 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
  .debug_rnglists
-                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .debug_line    0x00000000      0x139 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .debug_str     0x00000000      0x162 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .debug_frame   0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .debug_line    0x00000000      0x139 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .debug_str     0x00000000      0x162 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .debug_frame   0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
- .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
- .debug_str     0x00000000       0xc1 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc8V2h3L.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc8V2h3L.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc8V2h3L.o
+ .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc8V2h3L.o
+ .debug_str     0x00000000       0xc1 C:\Users\Astra\AppData\Local\Temp\cc8V2h3L.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc8V2h3L.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc8V2h3L.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .data.matrix_A
-                0x00000000      0x144 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000      0x144 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .data.matrix_C
-                0x00000000       0xb4 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .data.Q        0x00000000       0x64 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .data.R        0x00000000      0x144 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000       0xb4 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .data.Q        0x00000000       0x64 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .data.R        0x00000000      0x144 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .rodata.SIGMA0_DIAG
-                0x00000000       0x24 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000       0x24 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .text.kalman_init
-                0x00000000      0x16c C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000      0x16c C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .text.update_one
-                0x00000000      0x234 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000      0x234 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .text.Kalman_filter
-                0x00000000      0x268 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .debug_info    0x00000000      0x44d C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .debug_abbrev  0x00000000      0x14c C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000      0x268 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .debug_info    0x00000000      0x44d C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .debug_abbrev  0x00000000      0x14c C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .debug_aranges
-                0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .debug_rnglists
-                0x00000000       0x22 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .debug_line    0x00000000      0x317 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .debug_str     0x00000000      0x1c5 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .debug_frame   0x00000000       0x84 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
+                0x00000000       0x22 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .debug_line    0x00000000      0x317 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .debug_str     0x00000000      0x1c5 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .debug_frame   0x00000000       0x84 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
  .text.mpu_read
-                0x00000000       0xa0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- .text.read_z   0x00000000      0x164 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
- .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
- .debug_str     0x00000000       0xc5 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
+                0x00000000       0xa0 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ .text.read_z   0x00000000      0x164 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccA9ZGlg.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccA9ZGlg.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccA9ZGlg.o
+ .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccA9ZGlg.o
+ .debug_str     0x00000000       0xc5 C:\Users\Astra\AppData\Local\Temp\ccA9ZGlg.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccA9ZGlg.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
- .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
- .debug_str     0x00000000       0xc1 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccA9ZGlg.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccEOmvAe.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccEOmvAe.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccEOmvAe.o
+ .debug_line    0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccEOmvAe.o
+ .debug_str     0x00000000       0xc1 C:\Users\Astra\AppData\Local\Temp\ccEOmvAe.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccEOmvAe.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccEOmvAe.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
  .text.arm_mat_add_f32
-                0x00000000       0x74 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .debug_info    0x00000000      0x1f5 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .debug_abbrev  0x00000000       0xe2 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+                0x00000000       0x74 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .debug_info    0x00000000      0x1f5 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .debug_abbrev  0x00000000       0xe2 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
  .debug_rnglists
-                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .debug_line    0x00000000      0x1a8 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .debug_str     0x00000000      0x2da C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .debug_line    0x00000000      0x1a8 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .debug_str     0x00000000      0x2da C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
  .text.arm_mat_cholesky_f32
-                0x00000000      0x1a4 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .debug_info    0x00000000      0x26f C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .debug_abbrev  0x00000000      0x11b C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+                0x00000000      0x1a4 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .debug_info    0x00000000      0x26f C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .debug_abbrev  0x00000000      0x11b C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
  .debug_rnglists
-                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .debug_line    0x00000000      0x295 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .debug_str     0x00000000      0x2d8 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .debug_frame   0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .debug_line    0x00000000      0x295 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .debug_str     0x00000000      0x2d8 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .debug_frame   0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
  .text.arm_mat_init_f32
-                0x00000000       0x2e C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .debug_info    0x00000000      0x140 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .debug_abbrev  0x00000000       0xb1 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+                0x00000000       0x2e C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .debug_info    0x00000000      0x140 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .debug_abbrev  0x00000000       0xb1 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
  .debug_rnglists
-                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .debug_line    0x00000000      0x170 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .debug_str     0x00000000      0x1e6 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .debug_line    0x00000000      0x170 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .debug_str     0x00000000      0x1e6 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
  .text.arm_mat_inverse_f32
-                0x00000000      0x6f2 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .debug_info    0x00000000      0x545 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .debug_abbrev  0x00000000      0x12e C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+                0x00000000      0x6f2 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .debug_info    0x00000000      0x545 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .debug_abbrev  0x00000000      0x12e C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
  .debug_rnglists
-                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .debug_line    0x00000000      0x33e C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .debug_str     0x00000000      0x339 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .debug_line    0x00000000      0x33e C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .debug_str     0x00000000      0x339 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
  .text.arm_mat_mult_f32
-                0x00000000       0xf2 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .debug_info    0x00000000      0x286 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .debug_abbrev  0x00000000       0xf4 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+                0x00000000       0xf2 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .debug_info    0x00000000      0x286 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .debug_abbrev  0x00000000       0xf4 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
  .debug_rnglists
-                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .debug_line    0x00000000      0x1e0 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .debug_str     0x00000000      0x2f6 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .debug_line    0x00000000      0x1e0 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .debug_str     0x00000000      0x2f6 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
  .text.arm_mat_scale_f32
-                0x00000000       0x6a C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .debug_info    0x00000000      0x1e8 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .debug_abbrev  0x00000000       0xf3 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+                0x00000000       0x6a C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .debug_info    0x00000000      0x1e8 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .debug_abbrev  0x00000000       0xf3 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
  .debug_rnglists
-                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .debug_line    0x00000000      0x1a3 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .debug_str     0x00000000      0x2d3 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .debug_line    0x00000000      0x1a3 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .debug_str     0x00000000      0x2d3 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
  .text.arm_mat_solve_lower_triangular_f32
-                0x00000000      0x120 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .debug_info    0x00000000      0x24c C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .debug_abbrev  0x00000000       0xfc C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+                0x00000000      0x120 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .debug_info    0x00000000      0x24c C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .debug_abbrev  0x00000000       0xfc C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
  .debug_rnglists
-                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .debug_line    0x00000000      0x213 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .debug_str     0x00000000      0x2cc C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .debug_line    0x00000000      0x213 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .debug_str     0x00000000      0x2cc C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
  .text.arm_mat_solve_upper_triangular_f32
-                0x00000000      0x122 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .debug_info    0x00000000      0x24b C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .debug_abbrev  0x00000000      0x10d C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+                0x00000000      0x122 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .debug_info    0x00000000      0x24b C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .debug_abbrev  0x00000000      0x10d C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
  .debug_rnglists
-                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .debug_line    0x00000000      0x215 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .debug_str     0x00000000      0x2cc C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .debug_line    0x00000000      0x215 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .debug_str     0x00000000      0x2cc C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
  .text.arm_mat_sub_f32
-                0x00000000       0x74 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .debug_info    0x00000000      0x1f5 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .debug_abbrev  0x00000000       0xe2 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+                0x00000000       0x74 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .debug_info    0x00000000      0x1f5 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .debug_abbrev  0x00000000       0xe2 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
  .debug_rnglists
-                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .debug_line    0x00000000      0x1a8 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .debug_str     0x00000000      0x2da C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
+                0x00000000       0x13 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .debug_line    0x00000000      0x1a8 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .debug_str     0x00000000      0x2da C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
  .text.arm_mat_trans_f32
-                0x00000000       0x80 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .debug_info    0x00000000      0x20f C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .debug_abbrev  0x00000000       0xf4 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+                0x00000000       0x80 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .debug_info    0x00000000      0x20f C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .debug_abbrev  0x00000000       0xf4 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
  .debug_rnglists
-                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .debug_line    0x00000000      0x1ab C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .debug_str     0x00000000      0x2c7 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .debug_line    0x00000000      0x1ab C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .debug_str     0x00000000      0x2c7 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
- .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
- .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
- .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+ .text          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
+ .data          0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
+ .bss           0x00000000        0x0 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
  .text.arm_mat_vec_mult_f32
-                0x00000000      0x270 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
- .debug_info    0x00000000      0x2b1 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
- .debug_abbrev  0x00000000       0xe1 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+                0x00000000      0x270 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
+ .debug_info    0x00000000      0x2b1 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
+ .debug_abbrev  0x00000000       0xe1 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
  .debug_aranges
-                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+                0x00000000       0x20 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
  .debug_rnglists
-                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
- .debug_line    0x00000000      0x298 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
- .debug_str     0x00000000      0x267 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
- .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
- .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+                0x00000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
+ .debug_line    0x00000000      0x298 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
+ .debug_str     0x00000000      0x267 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
+ .comment       0x00000000       0x47 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
+ .debug_frame   0x00000000       0x38 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
  .text          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
  .data          0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
  .bss           0x00000000        0x0 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
@@ -619,24 +619,24 @@ SRAM             0x20000000         0x00008000         xrw
 
 Linker script and memory map
 
-LOAD C:\Users\Astra\AppData\Local\Temp\ccXGAzAB.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccWRyMLV.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccjJc9QN.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
-LOAD C:\Users\Astra\AppData\Local\Temp\cczS16VW.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccVQjwp1.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccrdsWWh.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccFlpBjD.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccFW4ZC6.o
-LOAD C:\Users\Astra\AppData\Local\Temp\cc71KK1H.o
-LOAD C:\Users\Astra\AppData\Local\Temp\cc15Mg9l.o
-LOAD C:\Users\Astra\AppData\Local\Temp\cczGDFRa.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccjdJE16.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccPiWcX6.o
-LOAD C:\Users\Astra\AppData\Local\Temp\cc1j8O9d.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccw8qEai.o
-LOAD C:\Users\Astra\AppData\Local\Temp\ccb0WyMv.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccs9dgMb.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cc8V2h3L.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cc6fatnw.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccA9ZGlg.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccEOmvAe.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccury1qo.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccXyRbSr.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cc8eFUGF.o
+LOAD C:\Users\Astra\AppData\Local\Temp\cc9fwg8V.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccm1LeQn.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccl3xb2T.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccYh4fHt.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccnzHxwb.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccGfJ4IW.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccbSdpaP.o
+LOAD C:\Users\Astra\AppData\Local\Temp\ccmsmKQP.o
 LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
 START GROUP
 LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a
@@ -650,80 +650,80 @@ LOAD C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/
 END GROUP
                 0x20008000                        _estack = (ORIGIN (SRAM) + LENGTH (SRAM))
 
-.text           0x00000000      0xaf0
+.text           0x00000000      0xb08
  *(.isr_vector)
- .isr_vector    0x00000000       0x40 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .isr_vector    0x00000000       0x40 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
                 0x00000000                vector_table
  *(.text*)
  .text.mpu_write
-                0x00000040       0xa4 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x00000040       0xa4 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
                 0x00000040                mpu_write
  .text.mpu_burst_read
-                0x000000e4       0xc4 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x000000e4       0xc4 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
                 0x000000e4                mpu_burst_read
- .text.main     0x000001a8      0x50c C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .text.main     0x000001a8      0x524 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
                 0x000001a8                main
  .text.Reset_Handler
-                0x000006b4       0x74 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
-                0x000006b4                Reset_Handler
+                0x000006cc       0x74 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
+                0x000006cc                Reset_Handler
  .text.Default_Handler
-                0x00000728        0x8 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
-                0x00000728                SysTick_Handler
-                0x00000728                NMI_Handler
-                0x00000728                Default_Handler
-                0x00000728                HardFault_Handler
- .text.atan2f   0x00000730        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
-                0x00000730                atan2f
- .text.sqrtf    0x00000734       0x50 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
-                0x00000734                sqrtf
+                0x00000740        0x8 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
+                0x00000740                SysTick_Handler
+                0x00000740                NMI_Handler
+                0x00000740                Default_Handler
+                0x00000740                HardFault_Handler
+ .text.atan2f   0x00000748        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+                0x00000748                atan2f
+ .text.sqrtf    0x0000074c       0x50 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+                0x0000074c                sqrtf
  .text.__ieee754_sqrtf
-                0x00000784        0x8 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
-                0x00000784                __ieee754_sqrtf
+                0x0000079c        0x8 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+                0x0000079c                __ieee754_sqrtf
  .text.__ieee754_atan2f
-                0x0000078c      0x144 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
-                0x0000078c                __ieee754_atan2f
- .text.atanf    0x000008d0      0x1b8 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
-                0x000008d0                atanf
- .text.fabsf    0x00000a88       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
-                0x00000a88                fabsf
- .text.__errno  0x00000a98        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
-                0x00000a98                __errno
+                0x000007a4      0x144 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+                0x000007a4                __ieee754_atan2f
+ .text.atanf    0x000008e8      0x1b8 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+                0x000008e8                atanf
+ .text.fabsf    0x00000aa0       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                0x00000aa0                fabsf
+ .text.__errno  0x00000ab0        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+                0x00000ab0                __errno
  *(.rodata*)
- .rodata        0x00000aa4       0x11 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- *fill*         0x00000ab5        0x3 
+ .rodata        0x00000abc       0x11 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ *fill*         0x00000acd        0x3 
  .rodata.CSWTCH.7
-                0x00000ab8        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+                0x00000ad0        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
  .rodata.CSWTCH.6
-                0x00000ac4        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+                0x00000adc        0xc C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
  .rodata.atanlo
-                0x00000ad0       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+                0x00000ae8       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
  .rodata.atanhi
-                0x00000ae0       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
-                0x00000af0                        . = ALIGN (0x4)
-                0x00000af0                        _etext = .
+                0x00000af8       0x10 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+                0x00000b08                        . = ALIGN (0x4)
+                0x00000b08                        _etext = .
 
-.glue_7         0x00000af0        0x0
- .glue_7        0x00000af0        0x0 linker stubs
+.glue_7         0x00000b08        0x0
+ .glue_7        0x00000b08        0x0 linker stubs
 
-.glue_7t        0x00000af0        0x0
- .glue_7t       0x00000af0        0x0 linker stubs
+.glue_7t        0x00000b08        0x0
+ .glue_7t       0x00000b08        0x0 linker stubs
 
-.vfp11_veneer   0x00000af0        0x0
- .vfp11_veneer  0x00000af0        0x0 linker stubs
+.vfp11_veneer   0x00000b08        0x0
+ .vfp11_veneer  0x00000b08        0x0 linker stubs
 
-.v4_bx          0x00000af0        0x0
- .v4_bx         0x00000af0        0x0 linker stubs
+.v4_bx          0x00000b08        0x0
+ .v4_bx         0x00000b08        0x0 linker stubs
 
-.iplt           0x00000af0        0x0
- .iplt          0x00000af0        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+.iplt           0x00000b08        0x0
+ .iplt          0x00000b08        0x0 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
 
-.rel.dyn        0x00000af0        0x0
- .rel.iplt      0x00000af0        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+.rel.dyn        0x00000b08        0x0
+ .rel.iplt      0x00000b08        0x0 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
 
-.data           0x20000000      0x218 load address 0x00000af0
+.data           0x20000000      0x218 load address 0x00000b08
                 0x20000000                        _sdata = .
  *(.data*)
- .data.Z        0x20000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .data.Z        0x20000000       0x14 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
                 0x20000000                Z
  .data._impure_ptr
                 0x20000014        0x4 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
@@ -734,14 +734,14 @@ END GROUP
                 0x20000218                        . = ALIGN (0x4)
                 0x20000218                        _edata = .
 
-.igot.plt       0x20000218        0x0 load address 0x00000d08
- .igot.plt      0x20000218        0x0 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+.igot.plt       0x20000218        0x0 load address 0x00000d20
+ .igot.plt      0x20000218        0x0 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
 
-.bss            0x20000218      0x154 load address 0x00000d08
+.bss            0x20000218      0x154 load address 0x00000d20
                 0x20000218                        _sbss = .
  *(.bss*)
  .bss.Noise_Sample
-                0x20000218       0x1c C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x20000218       0x1c C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
                 0x20000218                Noise_Sample
  .bss.__sf      0x20000234      0x138 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
                 0x20000234                __sf
@@ -752,49 +752,49 @@ END GROUP
 OUTPUT(build/drone.elf elf32-littlearm)
 LOAD linker stubs
 
-.debug_info     0x00000000      0x5c7
- .debug_info    0x00000000      0x480 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- .debug_info    0x00000480      0x147 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+.debug_info     0x00000000      0x5e2
+ .debug_info    0x00000000      0x49b C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ .debug_info    0x0000049b      0x147 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
 
 .debug_abbrev   0x00000000      0x275
- .debug_abbrev  0x00000000      0x18e C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- .debug_abbrev  0x0000018e       0xe7 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .debug_abbrev  0x00000000      0x18e C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ .debug_abbrev  0x0000018e       0xe7 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
 
 .debug_aranges  0x00000000       0x68
  .debug_aranges
-                0x00000000       0x40 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x00000000       0x40 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
  .debug_aranges
-                0x00000040       0x28 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+                0x00000040       0x28 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
 
 .debug_rnglists
                 0x00000000       0x49
  .debug_rnglists
-                0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x00000000       0x30 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
  .debug_rnglists
-                0x00000030       0x19 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+                0x00000030       0x19 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
 
-.debug_line     0x00000000      0x8ae
- .debug_line    0x00000000      0x73c C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- .debug_line    0x0000073c      0x172 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+.debug_line     0x00000000      0x8c2
+ .debug_line    0x00000000      0x750 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ .debug_line    0x00000750      0x172 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
 
 .debug_str      0x00000000      0x219
- .debug_str     0x00000000      0x219 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .debug_str     0x00000000      0x219 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
                                 0x22f (size before relaxing)
- .debug_str     0x00000219        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .debug_str     0x00000219        0x0 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
                                 0x1b2 (size before relaxing)
 
 .comment        0x00000000       0x46
- .comment       0x00000000       0x46 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+ .comment       0x00000000       0x46 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
                                  0x47 (size before relaxing)
- .comment       0x00000046        0x0 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .comment       0x00000046        0x0 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
                                  0x47 (size before relaxing)
 
 .ARM.attributes
                 0x00000000       0x34
  .ARM.attributes
-                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
+                0x00000000       0x34 C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
  .ARM.attributes
-                0x00000034       0x34 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+                0x00000034       0x34 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
  .ARM.attributes
                 0x00000068       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
  .ARM.attributes
@@ -815,8 +815,8 @@ LOAD linker stubs
                 0x00000208       0x34 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
 
 .debug_frame    0x00000000      0x3c8
- .debug_frame   0x00000000       0xec C:\Users\Astra\AppData\Local\Temp\ccwzcoFP.o
- .debug_frame   0x000000ec       0x48 C:\Users\Astra\AppData\Local\Temp\ccxxkLc6.o
+ .debug_frame   0x00000000       0xec C:\Users\Astra\AppData\Local\Temp\ccge7x7j.o
+ .debug_frame   0x000000ec       0x48 C:\Users\Astra\AppData\Local\Temp\cckDmGFh.o
  .debug_frame   0x00000134       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
  .debug_frame   0x00000154       0x48 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
  .debug_frame   0x0000019c       0x20 C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)

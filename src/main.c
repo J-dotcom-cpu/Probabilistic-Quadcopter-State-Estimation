@@ -204,6 +204,8 @@ int main(void)
         }
         while ((UART0_FR_R & 0x20u) != 0u) { }
         UART0_DR_R = '\n';
+
+        for(int i= 0; i < 300000;i++);
     }
 }
 
