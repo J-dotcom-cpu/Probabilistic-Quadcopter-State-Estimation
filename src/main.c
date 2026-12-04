@@ -1,17 +1,11 @@
 #include "stdint.h"
 #include "tm4c123gh6pm.h"
 #include "uart.h"
-#include "i2c.h"
 #include "mpu6500.h"
 #include "delay.h"
 #include "pwm.h"
 #include "stdio.h"
 #include <math.h>
-
-volatile uint32_t time_since_boot = 0;   // ms, ++ in SysTick_Handler
-volatile uint32_t last_rc_ms = 0;        // for the failsafe below
-volatile int controllerX, controllerY, controllerZ, controllerR;
-volatile int ArmMotors = 0;
 
 // int Read_MPU_ADDR(void){}
 
