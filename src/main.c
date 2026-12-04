@@ -1,217 +1,239 @@
-#include "stdint.h"
+/*
+ * main.c - QFC flight loop, TM4C123 (EK-TM4C123GXL), register level
+ *
+ * Every 1 ms (SysTick):
+ *   IMU -> Kalman filter -> arming / failsafe -> cascaded PID + mixer -> ESCs
+ * plus MAVLink to the ESP32: heartbeat 1 Hz, attitude 50 Hz, loop time 1 Hz.
+ *
+ * BENCH_TEST = 1 (the default) is the props-off sign check:
+ *   the motors are never driven, the controller runs at a pretend 30 % throttle,
+ *   and roll, pitch, yaw rate and the four motor values are printed on the USB
+ *   serial port (115200) ten times a second. Tilt the frame by hand and check the
+ *   table. Set BENCH_TEST to 0 only when every row is right.
+ *
+ * LEDs: red = IMU not found (will not arm), blue = disarmed, green = armed,
+ *       blue + green (cyan) = bench test.
+ */
+#include <stdint.h>
+#include <math.h>
 #include "tm4c123gh6pm.h"
 #include "uart.h"
 #include "mpu6500.h"
-#include "delay.h"
+#include "kalman.h"
+#include "control.h"
 #include "pwm.h"
-#include "stdio.h"
-#include <math.h>
+#include "mav.h"
+#include "types.h"
 
-// int Read_MPU_ADDR(void){}
+/* ---- settings ------------------------------------------------------------- */
+#define BENCH_TEST        1         /* 1 = props-off sign check, motors never spin  */
+#define BENCH_THROTTLE    0.30f     /* pretend throttle in bench test               */
 
-#define ACCEL_SCALE  (1.0f / 8192.0f)                  /* g per count     (±4 g)   */
-#define GYRO_SCALE   ((3.14159265f / 180.0f) / 65.5f)   /* rad/s per count (±500 dps) */
-#define TEMP_SCALE   (1.0f / 333.87f)                  /* °C per count                 */
-#define TEMP_OFFSET  21.0f                             /* °C         */
+#define MAX_ANGLE_DEG     30.0f     /* full roll / pitch stick = this many degrees  */
+#define MAX_YAW_RATE_DPS  120.0f    /* full yaw stick = this many deg/s             */
+#define ROLL_STICK_SIGN   ( 1.0f)   /* flip if the stick moves the wrong way        */
+#define PITCH_STICK_SIGN  (-1.0f)   /* stick forward (x > 0) = nose down            */
+#define YAW_STICK_SIGN    ( 1.0f)
 
-float Z[5] = {1.0f,1.0f,1.0f,1.0f,1.0f};
-float Noise_Sample[7];
+#define RC_TIMEOUT_MS     500u      /* failsafe: no sticks this long -> disarm      */
+#define TILT_CUTOFF_DEG   60.0f     /* crash: tilted more than this -> disarm       */
 
-/* ---- shared with mav.c --------------------------------------------- */
-volatile uint32_t time_since_boot = 0;   /* ms; increment it in SysTick_Handler (1 kHz) */
-volatile uint32_t last_rc_ms = 0;        /* set by mav.c on every MANUAL_CONTROL        */
-volatile int controllerX, controllerY, controllerZ, controllerR;   /* sticks, from QGC  */
-volatile int ArmMotors = 0;
-/* Failsafe, for the flight loop:
- *   if (ArmMotors && time_since_boot - last_rc_ms > 500) ArmMotors = 0;            */
+#define RAD2DEG           57.29578f
 
-void mpu_write(uint8_t addr, uint8_t data){
-    GPIO_PORTA_DATA_R &= ~0x08;
-    while((SSI0_SR_R & 0x02u) == 0) { }
-    SSI0_DR_R = addr & 0x7Fu;
-    while((SSI0_SR_R & 0x04u)== 0){ }
-    (void)SSI0_DR_R;
-    while((SSI0_SR_R & 0x02u) == 0) { }
-    SSI0_DR_R = data;
-    while((SSI0_SR_R & 0x04u)== 0){ }
-    (void)SSI0_DR_R;
-    GPIO_PORTA_DATA_R |= 0x08;
-    for (volatile int i = 0; i < 10; i++) { }   /* brief CS-high time */
-}
+/* ---- shared with mav.c ---------------------------------------------------- */
+volatile uint32_t time_since_boot = 0;   /* ms, counted in SysTick_Handler           */
+volatile uint32_t last_rc_ms = 0;        /* set by mav.c on every MANUAL_CONTROL     */
+volatile int controllerX, controllerY, controllerZ, controllerR;   /* sticks, from QGC */
+volatile int ArmMotors = 0;              /* set by mav.c (arm/disarm command)        */
+volatile int ArmAllowed = 0;             /* set here: IMU found and not in bench test */
 
-uint8_t mpu_read(uint8_t addr){
-    uint8_t result;
-    GPIO_PORTA_DATA_R &= ~0x08;
-    while((SSI0_SR_R & 0x02u) == 0){ }
-    SSI0_DR_R = addr | 0x80u;
-    while ((SSI0_SR_R & 0x04u) == 0u) { }
-    (void)SSI0_DR_R; 
-    while ((SSI0_SR_R & 0x02u) == 0u) { }
-    SSI0_DR_R = 0x00u;
-    while((SSI0_SR_R & 0x04u) == 0){ }
-    result =  (uint8_t)(SSI0_DR_R & 0xFFu); // SSI0 is a 32 bit register
-    GPIO_PORTA_DATA_R |= 0x08;
-    for (volatile int i = 0; i < 10; i++) { }   /* brief CS-high time */
-    return result;
-}
+static volatile uint8_t tick = 0;
 
-void mpu_burst_read(uint8_t addr, uint8_t *buf, uint8_t count){
-    int i = 0;
-    GPIO_PORTA_DATA_R &= ~0x08;
-    while((SSI0_SR_R & 0x02u) == 0u){ }
-    SSI0_DR_R = addr | 0x80u;
-    while ((SSI0_SR_R & 0x04u) == 0u) { }
-    (void)SSI0_DR_R;
-    while(i < count){ 
-        while ((SSI0_SR_R & 0x02u) == 0u) { }
-        SSI0_DR_R = 0x00u;
-        while((SSI0_SR_R & 0x04u) == 0){ }
-        buf[i] =  (uint8_t)(SSI0_DR_R & 0xFFu); // SSI0 is a 32 bit register
-        i++;
-    }
-    GPIO_PORTA_DATA_R |= 0x08;
-    for (volatile int i = 0; i < 10; i++) { }
- }
-
-void read_z(float z[5])
+/* ---- clock: 80 MHz from the 16 MHz crystal through the PLL ---------------- */
+static void PLL_Init80(void)
 {
-    uint8_t pl[14];
-    int16_t v[7];
-
-    mpu_burst_read(0x3B, pl, 14);
-    for (int k = 0; k < 7; k++)                         /* high byte first, then cast */
-        v[k] = (int16_t)(((uint16_t)pl[2 * k] << 8) | pl[2 * k + 1]);
-
-    float ax = v[0] * ACCEL_SCALE, ay = v[1] * ACCEL_SCALE, az = v[2] * ACCEL_SCALE;
-    z[0] = atan2f(ay, az);                              /* phi_acc   [rad]   */
-    z[1] = atan2f(-ax, sqrtf(ay * ay + az * az));       /* theta_acc [rad]   */
-    z[2] = v[4] * GYRO_SCALE;                           /* gx        [rad/s] */
-    z[3] = v[5] * GYRO_SCALE;                           /* gy        [rad/s] */
-    z[4] = v[6] * GYRO_SCALE;                           /* gz        [rad/s] */
+    SYSCTL_RCC2_R |= 0x80000000u;                     /* USERCC2: use RCC2             */
+    SYSCTL_RCC2_R |= 0x00000800u;                     /* BYPASS2: run raw while setting */
+    if (SYSCTL_RCC_R & 0x00000001u) {                 /* main oscillator off?          */
+        SYSCTL_RCC_R &= ~0x00000001u;                 /* MOSCDIS = 0: crystal on       */
+        for (volatile uint32_t i = 0; i < 20000u; i++) { }   /* let it start            */
+    }
+    SYSCTL_RCC_R  = (SYSCTL_RCC_R & ~0x000007C0u) | 0x00000540u;   /* XTAL = 16 MHz    */
+    SYSCTL_RCC2_R &= ~0x00000070u;                    /* OSCSRC2 = main oscillator     */
+    SYSCTL_RCC2_R &= ~0x00002000u;                    /* PWRDN2 = 0: PLL on            */
+    SYSCTL_RCC2_R |= 0x40000000u;                     /* DIV400: 400 MHz PLL output    */
+    SYSCTL_RCC2_R  = (SYSCTL_RCC2_R & ~0x1FC00000u) | (4u << 22);  /* 400 / (4+1) = 80 */
+    while ((SYSCTL_RIS_R & 0x00000040u) == 0u) { }    /* wait for PLL lock (PLLLRIS)   */
+    SYSCTL_RCC2_R &= ~0x00000800u;                    /* BYPASS2 = 0: use the PLL      */
 }
 
+/* ---- SysTick: 1 kHz tick -------------------------------------------------- */
+static void SysTick_Init1kHz(void)
+{
+    NVIC_ST_CTRL_R    = 0u;
+    NVIC_ST_RELOAD_R  = 80000u - 1u;                  /* 80 MHz / 80000 = 1 kHz        */
+    NVIC_ST_CURRENT_R = 0u;
+    NVIC_SYS_PRI3_R   = (NVIC_SYS_PRI3_R & 0x00FFFFFFu) | 0x20000000u;  /* priority 1  */
+    NVIC_ST_CTRL_R    = 0x07u;                        /* core clock, interrupt, enable */
+}
+
+void SysTick_Handler(void)
+{
+    time_since_boot++;
+    tick = 1;
+}
+
+/* ---- LEDs on PF1 (red), PF2 (blue), PF3 (green) --------------------------- */
+#define LED_RED   0x02u
+#define LED_BLUE  0x04u
+#define LED_GREEN 0x08u
+
+static void LED_Init(void)
+{
+    SYSCTL_RCGCGPIO_R |= 0x20u;
+    while ((SYSCTL_PRGPIO_R & 0x20u) == 0u) { }
+    GPIO_PORTF_DIR_R  |= 0x0Eu;
+    GPIO_PORTF_DEN_R  |= 0x0Eu;
+    GPIO_PORTF_DATA_R &= ~0x0Eu;
+}
+
+static void LED_Set(uint32_t leds)
+{
+    GPIO_PORTF_DATA_R = (GPIO_PORTF_DATA_R & ~0x0Eu) | (leds & 0x0Eu);
+}
+
+/* ---- bench print: roll, pitch (0.1 deg), yaw rate (deg/s), M1..M4 (0..1000) */
+static void bench_print(float roll, float pitch, float gz, const float m[4])
+{
+    UART0_PrintInt((int32_t)(roll * 10.0f));   UART0_PutByte(',');
+    UART0_PrintInt((int32_t)(pitch * 10.0f));  UART0_PutByte(',');
+    UART0_PrintInt((int32_t)gz);
+    for (int i = 0; i < 4; i++) {
+        UART0_PutByte(',');
+        UART0_PrintInt((int32_t)(m[i] * 1000.0f));
+    }
+    UART0_Print("\r\n");
+}
+
+static float clamp_unit(float v) { return v < -1.0f ? -1.0f : (v > 1.0f ? 1.0f : v); }
 
 int main(void)
 {
-    /* =================== UART0: PA0 = RX, PA1 = TX, 115200 baud ======== */
-    SYSCTL_RCGCUART_R |= 0x01u;                       /* power UART0 */
-    SYSCTL_RCGCGPIO_R |= 0x01u;                       /* power port A */
-    while ((SYSCTL_PRUART_R & 0x01u) == 0u) { }
-    while ((SYSCTL_PRGPIO_R & 0x01u) == 0u) { }
+    PLL_Init80();                     /* everything below assumes 80 MHz */
+    LED_Init();
+    UART0_Init();
+    initPPM();                        /* ESCs see 1000 us from here on   */
+    spi0_init();
 
-    GPIO_PORTA_AFSEL_R |= 0x03u;                      /* PA0, PA1 -> peripheral */
-    GPIO_PORTA_PCTL_R   = (GPIO_PORTA_PCTL_R & 0xFFFFFF00u) | 0x00000011u;  /* UART0 */
-    GPIO_PORTA_DEN_R   |=  0x03u;
-    GPIO_PORTA_AMSEL_R &= ~0x03u;
+    uint8_t who = 0;
+    int imu_ok = imu_init(&who);
 
-    UART0_CTL_R &= ~0x01u;                            /* disable while configuring */
-    UART0_IBRD_R = 8u;                                /* 16 MHz / (16 x 115200) = 8.6806 */
-    UART0_FBRD_R = 44u;                               /* round(0.6806 x 64) */
-    UART0_LCRH_R = 0x70u;                             /* 8 bits, FIFO on (after IBRD/FBRD) */
-    UART0_CC_R   = 0x0u;                              /* system clock */
-    UART0_CTL_R  = 0x301u;                            /* enable UART, TX, RX */
+    UART0_Print("\r\nQFC start. WHO_AM_I = ");
+    UART0_PrintInt(who);
+    UART0_Print(imu_ok ? " (ok)\r\n" : " (IMU NOT FOUND - will not arm)\r\n");
 
-    /*SPI PROTOCOL*/
-    SYSCTL_RCGCSSI_R |= 0x01u; /*power SSI0*/ /*We use PA2,3,4,5 PORT A ALREADY POWERED*/
-    while((SYSCTL_PRSSI_R & 0x01u) == 0u){ }
+    LED_Set(imu_ok ? LED_BLUE : LED_RED);
 
-    GPIO_PORTA_AFSEL_R |= 0x34u;
-    GPIO_PORTA_AFSEL_R &= ~0x08u; // undoes the reset default: PA3 comes out of reset set up for SSI, and this line gives it back to GPIO.
-    GPIO_PORTA_PCTL_R = (GPIO_PORTA_PCTL_R & 0xFF0000FFu) | 0x00220200u; // 0x2 = SSI
-    GPIO_PORTA_DEN_R |= 0x3Cu; 
-    GPIO_PORTA_PUR_R |= 0x10u;
-    GPIO_PORTA_DATA_R |= 0x08u; /* PA3 high first: IMU deselected */
-    GPIO_PORTA_DIR_R |= 0x08u; // only for port A3 which we drive manually 
+    /* Kalman start-up: keep the drone still for about a second */
+    kalman_t kf = {0};
+    if (imu_ok) {
+        UART0_Print("Keep still: measuring gyro bias...\r\n");
+        kalman_init(&kf);
+    }
 
-    SSI0_CR1_R  = 0x00u;
-    SSI0_CC_R   = 0x0u;
-    SSI0_CPSR_R = 16u;
-    SSI0_CR0_R  = 0x00C7u;
-    SSI0_CR1_R  = 0x02u;
+    ArmAllowed = imu_ok && !BENCH_TEST;
+    UART1_Init();                     /* MAVLink receive interrupt on from here */
+    SysTick_Init1kHz();
 
-    const char hex[] = "0123456789ABCDEF";
+    if (BENCH_TEST) UART0_Print("BENCH TEST: motors disabled. roll,pitch [0.1 deg], yaw rate [deg/s], M1,M2,M3,M4 [0..1000]\r\n");
 
-    /*GYRO CONFIG*/
-    int g_addr = 0x1B; //GYRO CONFIG ADDR
-    /*ACCELEROMETER CONFIG*/
-    int a_addr = 0x1C;
+    float z[5];
+    float m[4] = {0.0f, 0.0f, 0.0f, 0.0f};
+    float motor_pct[4];
+    uint32_t last_ms = time_since_boot;
+    int was_armed = 0;
+    uint32_t loop_max_counts = 0;     /* worst loop time this second, in 12.5 ns counts */
 
-    /*Bit rate generation*/
-    //SSI0_CPSR_R = 16; // Even prescale value CPSDVSR; range from 2-254. Serial bit rate
-    //SSI0_CR0_R = 1 + SCR ; // CLCK further divided by value from 1 to 256. 
-    // frequency = SysClk/ (CPSDVSR * (1 + SCR))
-    // for master mode the system/piosc clock must be at least 2* SSInClk
     
-    //CPU TO FIFO: PARALLEL DATA WRITTEN PRIOR TO SERIAL CONVERSION THROUGH SSINTX PIN 
-    // FIFO (16 BIT WIDE AND 8 DEPTH) TO CPU : READ. SERIAL DATA IS READ FIRST PRIOR TO PARALLEL LOADING
-    //SSI0_CR0_R = FRF; // SELECT FRAME FORMAT ; We use Freescale SPI
+    while (1) {
+        while (!tick) { }             /* wait for the next 1 ms tick */
+        tick = 0;
+        uint32_t t_start = NVIC_ST_CURRENT_R;
+        uint32_t now = time_since_boot;
 
+        float dt = (float)(now - last_ms) * 0.001f;   /* 1 ms normally, 2 ms after an overrun */
+        last_ms = now;
+        if (dt < 0.001f) dt = 0.001f;
+        if (dt > 0.010f) dt = 0.010f;
 
-    // start communication with MPU
-
-    /*MPU CONFIG*/
-    mpu_write(0x6B, 0x80);
-    for (volatile uint32_t i = 0; i < 200000u; i++) { }   /* ~100 ms: let the reset finish */
-    mpu_write(0x6B, 0x01);
-    mpu_write(0x6A, 0x10);   /* USER_CTRL:     I2C_IF_DIS, SPI only                  */
-    mpu_write(0x1A, 0x03);   /* CONFIG:        gyro DLPF 41 Hz, FSYNC off            */
-    mpu_write(0x19, 0x00);   /* SMPLRT_DIV:    1 kHz / (1 + 0) = 1 kHz               */
-    mpu_write(0x1B, 0x08);   /* GYRO_CONFIG:   ±500 dps (FS_SEL = 01), FCHOICE_B = 00 */
-    mpu_write(0x1C, 0x08);   /* ACCEL_CONFIG:  ±4 g (FS_SEL = 01)                    */
-    mpu_write(0x1D, 0x03);   /* ACCEL_CONFIG2: accel DLPF 41 Hz, ACCEL_FCHOICE_B = 0 */
-
-    while(1){
-        uint8_t pl[14];
-        int16_t v[7];
-
-        mpu_burst_read(0x3B, pl, 14);
-        for (int k = 0; k < 7; k++) {                   /* high byte first, then cast */    
-            v[k] = (int16_t)(((uint16_t)pl[2 * k] << 8) | pl[2 * k + 1]);
+        if (!imu_ok) {                /* no IMU: never arm, keep the motors off */
+            ArmMotors = 0;
+            writePPMAllOff();
+            if (now % 1000u == 0u) mavlink_heartbeat_append();
+            mavlink_pop_queue();
+            continue;
         }
 
-        Noise_Sample[0] = v[0] * ACCEL_SCALE;                 /* ax   [g]     */
-        Noise_Sample[1] = v[1] * ACCEL_SCALE;                 /* ay   [g]     */
-        Noise_Sample[2] = v[2] * ACCEL_SCALE;                 /* az   [g]     */
-        Noise_Sample[3] = v[3] * TEMP_SCALE + TEMP_OFFSET;    /* temp [°C]    */
-        Noise_Sample[4] = v[4] * GYRO_SCALE;                  /* gx   [rad/s] */
-        Noise_Sample[5] = v[5] * GYRO_SCALE;                  /* gy   [rad/s] */
-        Noise_Sample[6] = v[6] * GYRO_SCALE;                  /* gz   [rad/s] */
+        /* 1. state estimate */
+        read_z(z);
+        Kalman_filter(&kf, z, dt);
 
-        float ax = Noise_Sample[0], ay = Noise_Sample[1], az = Noise_Sample[2];
-        Z[0] = atan2f(ay, az); 
-        Z[1] = atan2f(-ax, sqrtf(ay * ay + az * az));
-        Z[2] = Noise_Sample[4];
-        Z[3] = Noise_Sample[5];
-        Z[4] = Noise_Sample[6];
+        float roll  = kf.mu[0] * RAD2DEG;             /* deg   */
+        float pitch = kf.mu[1] * RAD2DEG;
+        float gx = (z[2] - kf.mu[6]) * RAD2DEG;       /* deg/s, gyro minus bias estimate */
+        float gy = (z[3] - kf.mu[7]) * RAD2DEG;
+        float gz = (z[4] - kf.mu[8]) * RAD2DEG;
 
-        int32_t out[6];
+        /* 2. safety: failsafe and crash cut-off */
+        if (ArmMotors && (int32_t)(now - last_rc_ms) > (int32_t)RC_TIMEOUT_MS) ArmMotors = 0;  /* link lost */
+        if (ArmMotors && (fabsf(roll) > TILT_CUTOFF_DEG || fabsf(pitch) > TILT_CUTOFF_DEG))
+            ArmMotors = 0;                                                         /* tipped over */
+        if (!ArmAllowed) ArmMotors = 0;
 
-        for (int k = 0; k < 5; k++) out[k] = (int32_t)(Z[k] * 1e6f);
-        out[5] = (int32_t)(Noise_Sample[3] * 100.0f);
+        /* 3. setpoints from the sticks (MANUAL_CONTROL: x, y, r = -1000..1000, z = 0..1000) */
+        float thr      = (float)controllerZ * 0.001f;
+        if (thr < 0.0f) thr = 0.0f;
+        if (thr > 1.0f) thr = 1.0f;
+        float roll_sp  = ROLL_STICK_SIGN  * clamp_unit(controllerY * 0.001f) * MAX_ANGLE_DEG;
+        float pitch_sp = PITCH_STICK_SIGN * clamp_unit(controllerX * 0.001f) * MAX_ANGLE_DEG;
+        float yaw_sp   = YAW_STICK_SIGN   * clamp_unit(controllerR * 0.001f) * MAX_YAW_RATE_DPS;
 
-        for (int k = 0; k < 6; k++) {
-            char d[11];                                       /* int32: up to 10 digits */
-            int  n = 0;
-            int32_t x = out[k];
-
-            if (x < 0) {
-                while ((UART0_FR_R & 0x20u) != 0u) { }
-                UART0_DR_R = '-';
-                x = -x;
-            }
-            do { d[n++] = (char)('0' + (x % 10)); x /= 10; } while (x != 0);
-            while (n > 0) {
-                while ((UART0_FR_R & 0x20u) != 0u) { }
-                UART0_DR_R = (uint8_t)d[--n];
-            }
-            while ((UART0_FR_R & 0x20u) != 0u) { }
-            UART0_DR_R = (k < 5) ? ',' : '\r';                /* commas between, CR at the end */
+        /* 4. control and motors */
+        if (BENCH_TEST) {
+            control_update(dt, BENCH_THROTTLE, 0.0f, 0.0f, 0.0f, roll, pitch, gx, gy, gz, m);
+            writePPMAllOff();                         /* never drive the motors */
+            LED_Set(LED_BLUE | LED_GREEN);
+            if (now % 100u == 0u) bench_print(roll, pitch, gz, m);
+        } else if (ArmMotors) {
+            if (!was_armed) control_reset();          /* fresh integrators on every arm */
+            control_update(dt, thr, roll_sp, pitch_sp, yaw_sp, roll, pitch, gx, gy, gz, m);
+            for (int i = 0; i < 4; i++) motor_pct[i] = m[i] * 100.0f;
+            updateMotorsAll(motor_pct);
+            LED_Set(LED_GREEN);
+        } else {
+            control_reset();
+            writePPMAllOff();
+            LED_Set(LED_BLUE);
         }
-        while ((UART0_FR_R & 0x20u) != 0u) { }
-        UART0_DR_R = '\n';
+        was_armed = ArmMotors;
 
-        for(int i= 0; i < 300000;i++);
+        /* 5. telemetry: queue a few messages, send at most one per loop */
+        if (now % 20u == 0u) {                        /* 50 Hz */
+            angle_t  a = { kf.mu[0], kf.mu[1], kf.mu[2] };                    /* rad   */
+            sensor_t s = { 0.0f, 0.0f, 0.0f, gx / RAD2DEG, gy / RAD2DEG, gz / RAD2DEG };  /* rad/s */
+            mavlink_attitude_send(&a, &s);
+        }
+        if (now % 1000u == 0u) {                      /* 1 Hz */
+            mavlink_heartbeat_append();
+            mavlink_named_int_append("LOOP_US", (int32_t)(loop_max_counts / 80u));
+            loop_max_counts = 0;
+        }
+        mavlink_pop_queue();
+
+        /* loop time: whole ticks passed x 80000 + what SysTick counted down since the start */
+        uint32_t ticks, t_end;
+        do { ticks = time_since_boot; t_end = NVIC_ST_CURRENT_R; } while (ticks != time_since_boot);
+        int32_t used = (int32_t)(ticks - now) * 80000 + (int32_t)t_start - (int32_t)t_end;
+        if (used > (int32_t)loop_max_counts) loop_max_counts = (uint32_t)used;
     }
 }
-
-

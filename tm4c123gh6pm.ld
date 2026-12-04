@@ -12,15 +12,21 @@ SECTIONS
     *(.text*)
     *(.rodata*)
     . = ALIGN(4);
-    _etext = .;
   } > FLASH
 
-  .data : AT(_etext) {
+  /* unwind tables some library code brings in; must sit in flash before .data's copy */
+  .ARM.exidx : {
+    *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+    . = ALIGN(4);
+  } > FLASH
+
+  .data : {
     _sdata = .;
     *(.data*)
     . = ALIGN(4);
     _edata = .;
-  } > SRAM
+  } > SRAM AT > FLASH
+  _etext = LOADADDR(.data);      /* startup.c copies .data from here */
 
   .bss (NOLOAD) : {
     _sbss = .;

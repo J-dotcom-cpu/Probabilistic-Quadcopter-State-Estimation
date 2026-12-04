@@ -1,0 +1,17 @@
+{
+  "configurations": [
+    {
+      "name": "TM4C123 (arm-none-eabi)",
+      "compilerPath": "C:/arm-gnu-toolchain-15.3.rel2-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe",
+      "compilerArgs": ["-mcpu=cortex-m4", "-mthumb", "-mfpu=fpv4-sp-d16", "-mfloat-abi=hard"],
+      "includePath": [
+        "${workspaceFolder}/inc",
+        "${workspaceFolder}/inc/cmsis",
+        "${workspaceFolder}/inc/mavlink/common"
+      ],
+      "cStandard": "c11",
+      "intelliSenseMode": "gcc-arm"
+    }
+  ],
+  "version": 4
+}

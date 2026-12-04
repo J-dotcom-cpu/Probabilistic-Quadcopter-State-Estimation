@@ -24,7 +24,7 @@ void UART1_Init(void)
     UART1_CTL_R  = 0u;                                /* off while configuring */
     /* 16 MHz clock, HSE (divide by 8): 16e6 / (8 x 2e6) = 1.0 -> IBRD 1, FBRD 0
        At 80 MHz instead: keep HSE and use IBRD 5, FBRD 0.                      */
-    UART1_IBRD_R = 1u;
+    UART1_IBRD_R = 5u;
     UART1_FBRD_R = 0u;
     UART1_LCRH_R = 0x70u;                             /* 8 bits, no parity, 1 stop, FIFOs on */
     UART1_CC_R   = 0u;                                /* system clock */

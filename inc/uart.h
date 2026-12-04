@@ -6,6 +6,7 @@
 void UART0_Init(void);
 void UART0_PutByte(char c);
 void UART0_Print(const char *s);
+void UART0_PrintInt(int32_t v);
 
 /* UART1 <-> ESP32 (MAVLink), in uart1.c */
 void UART1_Init(void);
