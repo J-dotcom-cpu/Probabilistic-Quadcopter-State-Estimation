@@ -17,7 +17,7 @@ SIZE    = arm-none-eabi-size
 
 # inc/mavlink = the MAVLink C library (c_library_v2); mavlink.h is in its common/ folder
 CFLAGS  = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard \
-          -O0 -g -Wall -Wextra -std=c11 \
+          -O2 -g -Wall -Wextra -std=c11 \
           -ffunction-sections -fdata-sections \
           -Iinc -Iinc/cmsis -Iinc/mavlink/common \
           -Wno-address-of-packed-member
