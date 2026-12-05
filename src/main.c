@@ -26,8 +26,9 @@
 #include "types.h"
 
 /* ---- settings ------------------------------------------------------------- */
-#define BENCH_TEST        1         /* 1 = props-off sign check, motors never spin  */
+#define BENCH_TEST        0         /* 1 = props-off sign check, motors never spin  */
 #define BENCH_THROTTLE    0.30f     /* pretend throttle in bench test               */
+#define ESC_CALIBRATE     0         /* 1 = one-time ESC throttle calibration. PROPS OFF! */
 
 #define MAX_ANGLE_DEG     30.0f     /* full roll / pitch stick = this many degrees  */
 #define MAX_YAW_RATE_DPS  120.0f    /* full yaw stick = this many deg/s             */
@@ -115,6 +116,36 @@ static void bench_print(float roll, float pitch, float gz, const float m[4])
     UART0_Print("\r\n");
 }
 
+#if ESC_CALIBRATE
+/* ---- ESC throttle-range calibration (PROPS OFF) ---------------------------
+ * 1. Flash with ESC_CALIBRATE 1, USB only, battery disconnected.
+ * 2. LED red: all four outputs at 2000 us. Connect the battery.
+ *    The ESCs play their tones, then beep to say "maximum stored".
+ * 3. Within about 2 s of those beeps, press SW1 (left button).
+ *    LED blue: outputs at 1000 us. The ESCs beep to say "minimum stored".
+ * 4. Disconnect the battery, set ESC_CALIBRATE back to 0 and reflash.     */
+static void esc_calibrate(void)
+{
+    float full[4] = { MAX_MOTOR_OUT, MAX_MOTOR_OUT, MAX_MOTOR_OUT, MAX_MOTOR_OUT };
+
+    GPIO_PORTF_DIR_R &= ~0x10u;                       /* SW1 = PF4, input with pull-up */
+    GPIO_PORTF_PUR_R |=  0x10u;
+    GPIO_PORTF_DEN_R |=  0x10u;
+
+    UART0_Print("\r\nESC CALIBRATION - PROPS OFF! Outputs at 2000 us.\r\n"
+                "Connect the battery, wait for the ESC beeps, then press SW1.\r\n");
+    LED_Set(LED_RED);
+    updateMotorsAll(full);                            /* 2000 us */
+
+    while (GPIO_PORTF_DATA_R & 0x10u) { }             /* SW1 reads 0 when pressed */
+
+    writePPMAllOff();                                 /* 1000 us */
+    LED_Set(LED_BLUE);
+    UART0_Print("Outputs at 1000 us. ESCs should confirm. Set ESC_CALIBRATE 0 and reflash.\r\n");
+    while (1) { }
+}
+#endif
+
 static float clamp_unit(float v) { return v < -1.0f ? -1.0f : (v > 1.0f ? 1.0f : v); }
 
 int main(void)
@@ -123,6 +154,9 @@ int main(void)
     LED_Init();
     UART0_Init();
     initPPM();                        /* ESCs see 1000 us from here on   */
+    #if ESC_CALIBRATE
+    esc_calibrate();                  /* never returns */
+    #endif
     spi0_init();
 
     uint8_t who = 0;
