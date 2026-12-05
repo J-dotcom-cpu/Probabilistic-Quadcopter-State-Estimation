@@ -8,7 +8,7 @@
 #define CONTROL_H
 
 /* ---- gains (start here, then tune) ---------------------------------- */
-#define KP_ANGLE  0.0f     /* outer loop; 0 = rate loop only, for the first tests */
+#define KP_ANGLE  4.0f     /* outer loop; 0 = rate loop only, for the first tests */
 #define KP_R      0.002f   /* roll / pitch rate P */
 #define KI_R      0.0f
 #define KD_R      0.0f
