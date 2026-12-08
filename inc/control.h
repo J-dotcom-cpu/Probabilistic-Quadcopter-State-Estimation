@@ -2,23 +2,29 @@
  * control.h - cascaded attitude controller (outer angle P, inner rate PID) + X mixer
  *
  * Units: angles in deg, rates in deg/s, throttle and motor outputs 0..1.
- * Gains are in "throttle fraction per deg/s", so they are small.
+ * The gains themselves are parameters (params.h): change them from QGC.
  */
 #ifndef CONTROL_H
 #define CONTROL_H
 
-/* ---- gains (start here, then tune) ---------------------------------- */
-#define KP_ANGLE  4.0f     /* outer loop; 0 = rate loop only, for the first tests */
-#define KP_R      0.002f   /* roll / pitch rate P */
-#define KI_R      0.0f
-#define KD_R      0.0f
-#define KP_Y      0.002f   /* yaw rate P */
-#define KI_Y      0.0f
+/* ---- default gains: used until you change them in QGC (then the saved
+ *      EEPROM values win; set PARAM_RESET = 1 in QGC to come back here) ---- */
+#define DEF_ANG_KP    0.0f     /* outer loop; 0 = rate loop only, for the first tuning   */
+#define DEF_RATE_KP   1.0f     /* roll & pitch rate P, x1000: 1.0 = 0.001 per deg/s      */
+#define DEF_RATE_KI   0.0f     /* roll & pitch rate I, x1000                              */
+#define DEF_RATE_KD   0.0f     /* roll & pitch rate D, x1000                              */
+#define DEF_YAW_KP    2.0f     /* yaw rate P, x1000                                       */
+#define DEF_YAW_KI    0.0f
+#define DEF_I_MAX     0.25f    /* cap on each I term (fraction of full throttle)          */
 
-#define RATE_SP_MAX   200.0f   /* deg/s, clamp on the outer loop's output        */
-#define I_MAX         0.25f    /* cap on each I term (fraction of full throttle) */
-#define THR_I_RESET   0.06f    /* below this throttle the integrators are held at 0 */
-#define MOTOR_IDLE    0.05f    /* lowest output while armed                      */
+#define RATE_SP_MAX   200.0f   /* deg/s, clamp on the outer loop's output                 */
+#define THR_I_RESET   0.06f    /* below this throttle the integrators are held at 0       */
+#define MOTOR_IDLE    0.05f    /* lowest output while armed                               */
+#define D_LPF_HZ      30.0f    /* low-pass on the D term: the gyro is noisy (see the logs) */
+#define TPA_THR       0.20f    /* gains were tuned on the rig at about this throttle; above it
+                                  the corrections are scaled down by TPA_THR / throttle      */
+#define I_WINDOW_DEG  10.0f    /* I only builds up within this many degrees of the target
+                                  angle (not while the drone rests on a stop or the ground) */
 
 /* Run both loops and the mixer once. Call every control step while armed.
  * m[0..3] = M1 front-left, M2 front-right, M3 back-left, M4 back-right (0..1). */
@@ -28,7 +34,7 @@ void control_update(float dt, float thr,
                     float gx, float gy, float gz,                      /* deg/s (gyro - bias) */
                     float m[4]);
 
-/* Zero the integrators and stored errors. Call every step while disarmed. */
+/* Zero the integrators and the D filter. Call every step while disarmed. */
 void control_reset(void);
 
 #endif /* CONTROL_H */

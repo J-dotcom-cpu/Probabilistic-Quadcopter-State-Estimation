@@ -24,6 +24,8 @@
 #include "pwm.h"
 #include "mav.h"
 #include "types.h"
+#include "params.h"
+#include "watchdog.h"
 
 /* ---- settings ------------------------------------------------------------- */
 #define BENCH_TEST        0         /* 1 = props-off sign check, motors never spin  */
@@ -38,6 +40,9 @@
 
 #define RC_TIMEOUT_MS     500u      /* failsafe: no sticks this long -> disarm      */
 #define TILT_CUTOFF_DEG   60.0f     /* crash: tilted more than this -> disarm       */
+
+#define WDT_TEST          0         /* 1 = freeze the loop 5 s after boot, to prove the
+                                       watchdog resets the Tiva (props OFF). Then back to 0 */
 
 #define RAD2DEG           57.29578f
 
@@ -150,6 +155,7 @@ static float clamp_unit(float v) { return v < -1.0f ? -1.0f : (v > 1.0f ? 1.0f :
 
 int main(void)
 {
+    int wdt_reset = watchdog_caused_reset();   /* read before anything else */
     PLL_Init80();                     /* everything below assumes 80 MHz */
     LED_Init();
     UART0_Init();
@@ -157,6 +163,7 @@ int main(void)
     #if ESC_CALIBRATE
     esc_calibrate();                  /* never returns */
     #endif
+    params_init();
     spi0_init();
 
     uint8_t who = 0;
@@ -165,6 +172,10 @@ int main(void)
     UART0_Print("\r\nQFC start. WHO_AM_I = ");
     UART0_PrintInt(who);
     UART0_Print(imu_ok ? " (ok)\r\n" : " (IMU NOT FOUND - will not arm)\r\n");
+    UART0_Print(params_from_eeprom() ? "Gains: saved values from EEPROM\r\n"
+                                     : "Gains: code defaults (nothing saved yet)\r\n");
+    
+    if (wdt_reset) UART0_Print("WARNING: the last reset was the WATCHDOG (main loop froze)\r\n");
 
     LED_Set(imu_ok ? LED_BLUE : LED_RED);
 
@@ -188,12 +199,14 @@ int main(void)
     int was_armed = 0;
     uint32_t loop_max_counts = 0;     /* worst loop time this second, in 12.5 ns counts */
 
-    
+    watchdog_init(WDT_TIMEOUT_MS);
     while (1) {
         while (!tick) { }             /* wait for the next 1 ms tick */
         tick = 0;
+        watchdog_feed();
         uint32_t t_start = NVIC_ST_CURRENT_R;
         uint32_t now = time_since_boot;
+        if (WDT_TEST && now > 5000u) { while (1) { } }
 
         float dt = (float)(now - last_ms) * 0.001f;   /* 1 ms normally, 2 ms after an overrun */
         last_ms = now;
@@ -204,6 +217,7 @@ int main(void)
             ArmMotors = 0;
             writePPMAllOff();
             if (now % 1000u == 0u) mavlink_heartbeat_append();
+            mavlink_params_service();
             mavlink_pop_queue();
             continue;
         }
@@ -211,9 +225,8 @@ int main(void)
         /* 1. state estimate */
         read_z(z);
         Kalman_filter(&kf, z, dt);
-
-        float roll  = kf.mu[0] * RAD2DEG;             /* deg   */
-        float pitch = kf.mu[1] * RAD2DEG;
+        float roll  = kf.mu[0] * RAD2DEG - P.roll_trim;    /* deg, level = 0 after trim, trims calculated during vibration testing */
+        float pitch = kf.mu[1] * RAD2DEG - P.pitch_trim;
         float gx = (z[2] - kf.mu[6]) * RAD2DEG;       /* deg/s, gyro minus bias estimate */
         float gy = (z[3] - kf.mu[7]) * RAD2DEG;
         float gz = (z[4] - kf.mu[8]) * RAD2DEG;
@@ -253,15 +266,17 @@ int main(void)
 
         /* 5. telemetry: queue a few messages, send at most one per loop */
         if (now % 20u == 0u) {                        /* 50 Hz */
-            angle_t  a = { kf.mu[0], kf.mu[1], kf.mu[2] };                    /* rad   */
+            angle_t  a = { roll / RAD2DEG, pitch / RAD2DEG, kf.mu[2] };       /* rad, trimmed */
             sensor_t s = { 0.0f, 0.0f, 0.0f, gx / RAD2DEG, gy / RAD2DEG, gz / RAD2DEG };  /* rad/s */
             mavlink_attitude_send(&a, &s);
         }
         if (now % 1000u == 0u) {                      /* 1 Hz */
             mavlink_heartbeat_append();
             mavlink_named_int_append("LOOP_US", (int32_t)(loop_max_counts / 80u));
+            if (wdt_reset) mavlink_named_int_append("WDT_RESET", 1);
             loop_max_counts = 0;
         }
+        mavlink_params_service();
         mavlink_pop_queue();
 
         /* loop time: whole ticks passed x 80000 + what SysTick counted down since the start */

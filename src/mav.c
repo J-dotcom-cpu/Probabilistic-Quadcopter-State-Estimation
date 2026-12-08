@@ -1,6 +1,8 @@
 #include "mav.h"
 #include "types.h"
 #include "cmsis_compiler.h"     /* __disable_irq, __get_PRIMASK, __set_PRIMASK */
+#include <string.h>
+#include "params.h"
 
 /* defined in main.c */
 extern volatile uint32_t time_since_boot;   /* ms                                   */
@@ -19,6 +21,14 @@ static volatile int msg_queue_tail = 0;
 static volatile int msg_queue_head = 0;
 
 static mavlink_message_t msg_queue[QUEUE_SIZE];
+
+/* parameter requests: the UART interrupt only notes them here,
+   mavlink_params_service() in the main loop answers them          */
+static volatile int   param_list_next   = -1;   /* next index to stream, -1 = idle */
+static volatile int   param_read_req    = -1;   /* one parameter asked for         */
+static volatile int   param_set_pending = 0;
+static volatile int   param_set_index;
+static volatile float param_set_value;
 
 
 void mavlink_queue_append(const mavlink_message_t* msg) {
@@ -59,9 +69,31 @@ void mavlink_parse(void) {
         if (mavlink_parse_char(MAVLINK_COMM_0, byte, &msg, &status)) {
             switch (msg.msgid) {
             case MAVLINK_MSG_ID_PARAM_REQUEST_LIST: {
-                mavlink_message_t response_msg;
-                mavlink_msg_param_value_pack(system_id, component_id, &response_msg, "param", 0.0, MAV_PARAM_TYPE_REAL32, 1, 0);
-                mavlink_queue_append(&response_msg);
+                mavlink_param_request_list_t req;
+                mavlink_msg_param_request_list_decode(&msg, &req);
+                if(req.target_system != system_id || (req.target_component != component_id && req.target_component != 0)) break;
+                param_list_next = 0;              /* the main loop sends them, one per loop */
+                break;
+            }
+
+            case MAVLINK_MSG_ID_PARAM_REQUEST_READ: {
+                mavlink_param_request_read_t req;
+                mavlink_msg_param_request_read_decode(&msg, &req);
+                if(req.target_system != system_id || (req.target_component != component_id && req.target_component != 0)) break;
+                int i = (req.param_index >= 0) ? req.param_index : params_find(req.param_id);
+                if(i >= 0 && i < params_count()) param_read_req = i;
+                break;
+            }
+
+            case MAVLINK_MSG_ID_PARAM_SET: {
+                mavlink_param_set_t set;
+                mavlink_msg_param_set_decode(&msg, &set);
+                if(set.target_system != system_id || (set.target_component != component_id && set.target_component != 0)) break;
+                int i = params_find(set.param_id);
+                if(i < 0) break;                  /* unknown name: QGC will time out */
+                param_set_index   = i;
+                param_set_value   = set.param_value;
+                param_set_pending = 1;            /* applied in the main loop (EEPROM) */
                 break;
             }
 
@@ -140,6 +172,54 @@ void mavlink_attitude_send(angle_t* angle, sensor_t* ag) {
 
 void mavlink_named_int_append(const char *name, int32_t value) {
     mavlink_message_t msg;
-    mavlink_msg_named_value_int_pack(system_id, component_id, &msg, time_since_boot, name, value);
+    char id[10] = {0};                    /* MAVLink copies exactly 10 bytes */
+    size_t n = strlen(name);
+    memcpy(id, name, n < sizeof id ? n : sizeof id);
+    mavlink_msg_named_value_int_pack(system_id, component_id, &msg, time_since_boot, id, value);
     mavlink_queue_append(&msg);
+}
+
+
+/* ---- parameters ------------------------------------------------------------ */
+
+static void param_send(int i) {
+    mavlink_message_t msg;
+    char id[16] = {0};                    /* MAVLink copies exactly 16 bytes */
+    const char *name = params_name(i);
+    size_t n = strlen(name);
+    memcpy(id, name, n < sizeof id ? n : sizeof id);
+    mavlink_msg_param_value_pack(system_id, component_id, &msg, id, params_get(i),
+                                 MAV_PARAM_TYPE_REAL32, (uint16_t)params_count(), (uint16_t)i);
+    mavlink_queue_append(&msg);
+}
+
+/* Call once per main-loop pass: answers at most one parameter request. */
+void mavlink_params_service(void) {
+    if(param_set_pending) {
+        uint32_t primask = __get_PRIMASK();
+        __disable_irq();
+        int   i = param_set_index;
+        float v = param_set_value;
+        param_set_pending = 0;
+        __set_PRIMASK(primask);
+
+        if(!ArmMotors) {                  /* changes only while disarmed */
+            int is_reset = (strcmp(params_name(i), "PARAM_RESET") == 0);
+            if(params_set(i, v) == 0 && is_reset && v >= 0.5f)
+                param_list_next = 0;      /* every value changed: send them all again */
+        }
+        param_send(i);                    /* reply with the value now in use: the new one
+                                             if accepted, the old one if refused */
+        return;
+    }
+    if(param_read_req >= 0) {
+        int i = param_read_req;
+        param_read_req = -1;
+        param_send(i);
+        return;
+    }
+    if(param_list_next >= 0) {
+        param_send(param_list_next);
+        if(++param_list_next >= params_count()) param_list_next = -1;
+    }
 }
