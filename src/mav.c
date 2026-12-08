@@ -179,6 +179,24 @@ void mavlink_named_int_append(const char *name, int32_t value) {
     mavlink_queue_append(&msg);
 }
 
+void mavlink_motors_append(const float m[4], int armed) {
+    /* SERVO_OUTPUT_RAW (36): the pulse each ESC is given, in us (1000 = stopped, 2000 = full),
+       same mapping as pwm.c. servo1..4 = M1 front-left, M2 front-right, M3 back-left,
+       M4 back-right. Disarmed: all 1000.                                                    */
+    mavlink_message_t msg;
+    uint16_t us[4];
+    for (int i = 0; i < 4; i++) {
+        float v = armed ? m[i] : 0.0f;
+        if (v < 0.0f) v = 0.0f;
+        if (v > 1.0f) v = 1.0f;
+        us[i] = (uint16_t)(1000.0f + 1000.0f * v + 0.5f);
+    }
+    mavlink_msg_servo_output_raw_pack(system_id, component_id, &msg, time_since_boot * 1000u, 0,
+                                      us[0], us[1], us[2], us[3], 0, 0, 0, 0,
+                                      0, 0, 0, 0, 0, 0, 0, 0);
+    mavlink_queue_append(&msg);
+}
+
 
 /* ---- parameters ------------------------------------------------------------ */
 

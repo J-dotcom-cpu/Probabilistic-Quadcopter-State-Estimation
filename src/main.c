@@ -274,6 +274,7 @@ int main(void)
             angle_t  a = { roll / RAD2DEG, pitch / RAD2DEG, kf.mu[2] };       /* rad, trimmed */
             sensor_t s = { 0.0f, 0.0f, 0.0f, gx / RAD2DEG, gy / RAD2DEG, gz / RAD2DEG };  /* rad/s */
             mavlink_attitude_send(&a, &s);
+            mavlink_motors_append(m, ArmMotors && !BENCH_TEST);   /* what each ESC is told */
         }
         if (now % 1000u == 0u) {                      /* 1 Hz */
             mavlink_heartbeat_append();
