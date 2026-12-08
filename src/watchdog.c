@@ -15,11 +15,11 @@
 
 static int running = 0;
 
-int watchdog_caused_reset(void)
+uint32_t reset_cause(void)
 {
     uint32_t cause = SYSCTL_RESC_R;
     SYSCTL_RESC_R = 0;                                /* clear, ready for next time */
-    return (cause & SYSCTL_RESC_WDT0) ? 1 : 0;
+    return cause;
 }
 
 void watchdog_init(uint32_t timeout_ms)

@@ -29,11 +29,16 @@ float matrix_C[5][9] = {
 };
 /* Measurement noise covariance (Thrun's Q): covariance of delta_t in z = C x + delta.
    Order: phi_acc, theta_acc, gx, gy, gz.  Units: rad^2 (angles), (rad/s)^2 (gyros).
-   Gyro entries as measured on the desk; accel-angle entries x10 for manoeuvres. */
+   Gyro entries as measured on the desk.
+   Accel-angle entries: in the air the accelerometer angle is NOT the tilt. Motor vibration
+   shakes it by tens of degrees, and while the drone speeds up sideways it reads close to
+   level whatever the tilt. 1.2e-5 made the angle follow the accelerometer within 35 ms;
+   1e-2 makes it follow over about 0.9 s, so the gyro carries the angle in between
+   (measured with this file on a PC: time constant 35 ms -> 918 ms). */
 
 static float Q[5][5] = {
-    { 1.2e-5f, 0,       0,         0,         0         },
-    { 0,       1.2e-5f, 0,         0,         0         },
+    { 1e-2f,   0,       0,         0,         0         },
+    { 0,       1e-2f,   0,         0,         0         },
     { 0,       0,       9.924e-7f, 0,         0         },
     { 0,       0,       0,         9.529e-7f, 0         },
     { 0,       0,       0,         0,         1.065e-6f },

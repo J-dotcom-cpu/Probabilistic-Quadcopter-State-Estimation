@@ -14,8 +14,10 @@
 
 #define WDT_TIMEOUT_MS  100u      /* no feed for this long = reset */
 
-int  watchdog_caused_reset(void); /* 1 if the LAST reset came from the watchdog.
-                                     Call once, first thing in main().          */
+uint32_t reset_cause(void);       /* why the LAST reset happened, then cleared:
+                                     1 = reset pin, 2 = power-on, 4 = brown-out
+                                     (supply dipped), 8 = watchdog, 16 = software;
+                                     bits add up. Call once, first thing in main(). */
 void watchdog_init(uint32_t timeout_ms);  /* starts it; it can't be stopped again */
 void watchdog_feed(void);         /* "still alive": call every loop             */
 

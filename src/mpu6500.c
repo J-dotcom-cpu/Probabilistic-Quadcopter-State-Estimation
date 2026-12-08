@@ -96,7 +96,7 @@ bool imu_init(uint8_t *who)
     mpu_write(MPU6500_SMPLRT_DIV,    0x00u);          /* 1 kHz                 */
     mpu_write(MPU6500_GYRO_CONFIG,   0x08u);          /* +-500 dps             */
     mpu_write(MPU6500_ACCEL_CONFIG,  0x08u);          /* +-4 g                 */
-    mpu_write(MPU6500_ACCEL_CONFIG2, 0x03u);          /* accel DLPF 41 Hz      */
+    mpu_write(MPU6500_ACCEL_CONFIG2, 0x05u);          /* accel DLPF 10 Hz: less vibration */
 
     /* Sensor registers may be read at up to 20 MHz; use 4 MHz (80 MHz / 20). */
     SSI0_CR1_R &= ~0x02u;

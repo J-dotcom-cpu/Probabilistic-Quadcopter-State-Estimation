@@ -155,7 +155,8 @@ static float clamp_unit(float v) { return v < -1.0f ? -1.0f : (v > 1.0f ? 1.0f :
 
 int main(void)
 {
-    int wdt_reset = watchdog_caused_reset();   /* read before anything else */
+    uint32_t rst_cause = reset_cause();           /* read before anything else */
+    int wdt_reset = (rst_cause & SYSCTL_RESC_WDT0) ? 1 : 0;
     PLL_Init80();                     /* everything below assumes 80 MHz */
     LED_Init();
     UART0_Init();
@@ -197,6 +198,7 @@ int main(void)
     float motor_pct[4];
     uint32_t last_ms = time_since_boot;
     int was_armed = 0;
+    int32_t disarm_reason = 0;        /* 1 = sticks stopped arriving, 2 = tilt cut-off */
     uint32_t loop_max_counts = 0;     /* worst loop time this second, in 12.5 ns counts */
 
     watchdog_init(WDT_TIMEOUT_MS);
@@ -232,9 +234,12 @@ int main(void)
         float gz = (z[4] - kf.mu[8]) * RAD2DEG;
 
         /* 2. safety: failsafe and crash cut-off */
-        if (ArmMotors && (int32_t)(now - last_rc_ms) > (int32_t)RC_TIMEOUT_MS) ArmMotors = 0;  /* link lost */
-        if (ArmMotors && (fabsf(roll) > TILT_CUTOFF_DEG || fabsf(pitch) > TILT_CUTOFF_DEG))
-            ArmMotors = 0;                                                         /* tipped over */
+        if (ArmMotors && (int32_t)(now - last_rc_ms) > (int32_t)RC_TIMEOUT_MS) {
+            ArmMotors = 0; disarm_reason = 1;                                      /* link lost */
+        }
+        if (ArmMotors && (fabsf(roll) > TILT_CUTOFF_DEG || fabsf(pitch) > TILT_CUTOFF_DEG)) {
+            ArmMotors = 0; disarm_reason = 2;                                      /* tipped over */
+        }
         if (!ArmAllowed) ArmMotors = 0;
 
         /* 3. setpoints from the sticks (MANUAL_CONTROL: x, y, r = -1000..1000, z = 0..1000) */
@@ -252,7 +257,7 @@ int main(void)
             LED_Set(LED_BLUE | LED_GREEN);
             if (now % 100u == 0u) bench_print(roll, pitch, gz, m);
         } else if (ArmMotors) {
-            if (!was_armed) control_reset();          /* fresh integrators on every arm */
+            if (!was_armed) { control_reset(); disarm_reason = 0; }   /* fresh integrators on every arm */
             control_update(dt, thr, roll_sp, pitch_sp, yaw_sp, roll, pitch, gx, gy, gz, m);
             for (int i = 0; i < 4; i++) motor_pct[i] = m[i] * 100.0f;
             updateMotorsAll(motor_pct);
@@ -274,6 +279,8 @@ int main(void)
             mavlink_heartbeat_append();
             mavlink_named_int_append("LOOP_US", (int32_t)(loop_max_counts / 80u));
             if (wdt_reset) mavlink_named_int_append("WDT_RESET", 1);
+            mavlink_named_int_append("RESET", (int32_t)rst_cause);   /* why it last started */
+            if (disarm_reason) mavlink_named_int_append("DISARM", disarm_reason);   /* why the motors were cut */
             loop_max_counts = 0;
         }
         mavlink_params_service();
